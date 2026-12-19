@@ -1,0 +1,79 @@
+{
+  "results": {
+    "music_100": {
+      "true_bpm": 100,
+      "est_bpm": 99.92,
+      "err_bpm": 0.08,
+      "conf": 40.75,
+      "beat_mae_ms": 17.7,
+      "chosen_lag": 52,
+      "snare_contrast_rotmax": 1.97,
+      "best_rotation": 0,
+      "low_ac": 0.9252,
+      "lag40_41": {
+        "40": {
+          "score": 0.0143,
+          "low_ac": 0.0099,
+          "contrast_rotmax": 0.4487,
+          "best_rot": 1
+        },
+        "41": {
+          "score": 0.0125,
+          "low_ac": 0.0104,
+          "contrast_rotmax": 0.2106,
+          "best_rot": 1
+        }
+      }
+    },
+    "music_128": {
+      "true_bpm": 128,
+      "est_bpm": 127.79,
+      "err_bpm": 0.21,
+      "conf": 46.84,
+      "beat_mae_ms": 29.5,
+      "chosen_lag": 40,
+      "snare_contrast_rotmax": 1.9552,
+      "best_rotation": 1,
+      "low_ac": 0.9314,
+      "lag40_41": {
+        "40": {
+          "score": 2.7525,
+          "low_ac": 0.9314,
+          "contrast_rotmax": 1.9552,
+          "best_rot": 1
+        },
+        "41": {
+          "score": 2.6742,
+          "low_ac": 0.8873,
+          "contrast_rotmax": 2.0138,
+          "best_rot": 0
+        }
+      }
+    },
+    "pad_only": {
+      "est_bpm": 95.58,
+      "conf": 1.09,
+      "chosen_lag": 54,
+      "snare_contrast_rotmax": 0.0484,
+      "best_rotation": 1,
+      "low_ac": 0.5497,
+      "lag40_41": {
+        "40": {
+          "score": 0.544,
+          "low_ac": 0.5093,
+          "contrast_rotmax": 0.0682,
+          "best_rot": 1
+        },
+        "41": {
+          "score": 0.525,
+          "low_ac": 0.5132,
+          "contrast_rotmax": 0.023,
+          "best_rot": 0
+        }
+      }
+    }
+  },
+  "H1_tempo": true,
+  "H2_beat_ms": true,
+  "H3_pad_conf_below_musical_min": true
+}
